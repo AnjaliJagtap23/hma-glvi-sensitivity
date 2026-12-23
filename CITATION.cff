@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: Please cite the accompanying manuscript and identify the revision of the code used in your analysis.
+title: Supplementary Material S1 for Predictor Redundancy and Structural Sensitivity in a Heuristic Glacial-Lake
+  Susceptibility Index for a High Mountain Asia Project Subset
+type: software
+authors:
+- family-names: Kadam
+  given-names: Sonali P.
+- family-names: Jagtap
+  given-names: Anjali A.
+- family-names: Warke
+  given-names: Kanchan
+- family-names: Sengar
+  given-names: Ashwini
+- family-names: Sawant
+  given-names: Kavita S.
+- family-names: Kadam
+  given-names: Anjali P.
+abstract: Python code and reference results for evaluating predictor redundancy and weight sensitivity in heuristic
+  glacial-lake screening. The study uses a High Mountain Asia project subset from 2008 to 2017.
+keywords:
+- glacial lakes
+- High Mountain Asia
+- predictor redundancy
+- sensitivity analysis
+- susceptibility screening
+preferred-citation:
+  type: generic
+  title: Predictor Redundancy and Structural Sensitivity in a Heuristic Glacial-Lake Susceptibility Index for
+    a High Mountain Asia Project Subset
+  authors:
+  - family-names: Kadam
+    given-names: Sonali P.
+  - family-names: Jagtap
+    given-names: Anjali A.
+  - family-names: Warke
+    given-names: Kanchan
+  - family-names: Sengar
+    given-names: Ashwini
+  - family-names: Sawant
+    given-names: Kavita S.
+  - family-names: Kadam
+    given-names: Anjali P.

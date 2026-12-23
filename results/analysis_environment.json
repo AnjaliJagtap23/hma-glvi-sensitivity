@@ -1,0 +1,13 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "shapely": "2.2.0",
+  "pyproj": "3.8.0",
+  "matplotlib": "3.10.8",
+  "independent_event_validation": false,
+  "joint_seed": 42,
+  "joint_draws_per_domain": 20000,
+  "joint_recomputed_this_invocation": true
+}

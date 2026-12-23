@@ -1,0 +1,17 @@
+{
+  "annual_feature_records.csv": "0fe4e74cfacd025b2d433c13ec63b76f21da55cb3b7f5b1d002aa77f578d81b9",
+  "provenance/Run_Provenance.json": "673153340de8c17c9891b55f5aa6a280e2b36017a1868f891d523b60ac0dba88",
+  "provenance/Source_Asset_Manifest.json": "e3f0a4b7a49a5262a0ec41e5d2177b4277b5a372fb751e3a82210914f017958f",
+  "snapshots/glacial_lakes_2008.json": "ded4518d602174b2e365d78398c56cc82633f11d33d4803939db26cefb0412bc",
+  "snapshots/glacial_lakes_2009.json": "dd6db0443ac7103917333e8df3feea8283b60a5cdea6568ece4a3dd27e6f4585",
+  "snapshots/glacial_lakes_2010.json": "89cbe8ad0ed120b1fe165135f5b8034691daff99c6f7490a5dc9b0ad58335219",
+  "snapshots/glacial_lakes_2011.json": "36467dea8dd2d9dc3e7a279f84570f72a1b43ee2af33a3f4a9bf34704236f38f",
+  "snapshots/glacial_lakes_2012.json": "9d3a6231a3e840fd3d815044dcda5ba796ebc011e451da22a6bd18d90cdaadec",
+  "snapshots/glacial_lakes_2013.json": "7ada318da8cb0fc17dee832784a8afc93707e51f176c2d6929e0638fa0137989",
+  "snapshots/glacial_lakes_2014.json": "ca6afaddfaa041b2f52ba4d54046350d05a3e4897b40db6f0428cf3b0746952b",
+  "snapshots/glacial_lakes_2015.json": "a3862da4998e922a1227f593405731247ddb9be2b0589bfc876219d08f011155",
+  "snapshots/glacial_lakes_2016.json": "ff8aa72aed0d9f7f1095ef3b776295fe64a6c4585f73b81d581052c3eb52bbca",
+  "snapshots/glacial_lakes_2017.json": "9a51fe8e316e717917e0ea22f160bc3bff94c96db22a53db93d156894a0e3b56",
+  "source_record_attributes.csv": "5f1e71e3173fb486e8ee170d7afe3e9ee6c6890954208e2c425cf2e488e34450",
+  "table4_labels.csv": "5941d4e9cd87f1b2bc6898aade56d70f03c8504fe947bcd6cbbd396f79e20e7c"
+}

@@ -1,0 +1,8 @@
+{
+  "main_draws": 10000,
+  "check_draws": 20000,
+  "max_abs_top20_frequency_change": 0.00495000000000001,
+  "interpretation": "Compare ensemble quantiles and frequency changes; no automatic claim of convergence.",
+  "tie_policy": "descending score then lake_year_id ascending; average ranks for correlations",
+  "not_event_probabilities": true
+}

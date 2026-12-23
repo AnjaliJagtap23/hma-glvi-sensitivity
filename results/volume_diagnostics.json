@@ -1,0 +1,15 @@
+{
+  "n_positive_lake_year_observations": 20681,
+  "n_distinct_source_GL_ID_labels": 3147,
+  "fitted_coefficient_A_m2_V_m3": 0.10400000000000033,
+  "fitted_exponent": 1.4199999999999997,
+  "fitted_coefficient_A_km2_V_million_m3": 34.43763663418945,
+  "descriptive_log_R2": 1.0,
+  "descriptive_log_RMSE": 1.7587473470765254e-15,
+  "candidate_equation": "V_m3=0.104*A_m2**1.42; candidate only, not documented provenance",
+  "candidate_max_abs_relative_residual": 5.925437081679981e-16,
+  "candidate_match_fraction": 1.0,
+  "numeric_rtol": 1e-10,
+  "numeric_atol_m3": 1e-06,
+  "interpretation": "dependency and formula reproduction; no independent bathymetry or inferential CI"
+}

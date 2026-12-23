@@ -1,0 +1,13 @@
+experiment,n_draws,metric,p05,median,p95
+bounded,10000,spearman_rho,0.9746818733747272,0.9932081733633709,0.999244392718286
+bounded,10000,same_band_pct,42.18374218374218,90.66859066859067,96.24819624819625
+bounded,10000,median_absolute_rank_change,8.0,27.0,65.0
+bounded,10000,top10_overlap_pct,70.0,90.0,100.0
+bounded,10000,top20_overlap_pct,80.0,90.0,100.0
+bounded,10000,top50_overlap_pct,80.0,90.0,96.0
+bounded,20000,spearman_rho,0.9744118152593852,0.9933311655460357,0.999246430368904
+bounded,20000,same_band_pct,41.702741702741704,90.76479076479076,96.2000962000962
+bounded,20000,median_absolute_rank_change,8.0,27.0,65.0
+bounded,20000,top10_overlap_pct,70.0,90.0,100.0
+bounded,20000,top20_overlap_pct,80.0,90.0,100.0
+bounded,20000,top50_overlap_pct,80.0,90.0,96.0
