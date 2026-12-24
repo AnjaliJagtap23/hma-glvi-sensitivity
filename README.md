@@ -6,7 +6,7 @@
 
 Sonali P. Kadam, Anjali A. Jagtap, Kanchan Warke, Ashwini Sengar, Kavita S. Sawant and Anjali P. Kadam
 
-This repository contains the analysis code, summary tables, weight draws, metrics for each draw and four figures. It omits the source inventory, detailed polygon results and editorial records. **You can verify the summary tables without the inventory.**
+**Complete research archive.** This copy contains source geometry, inventory exports and individual rankings. Keep it private until permission to redistribute the source records is confirmed. The separate `hma-glvi-sensitivity` package contains the code, figures and summary results for public sharing.
 
 ## How much does the top 20 change?
 
@@ -31,16 +31,25 @@ python verify_release.py
 
 The check verifies the [file hashes](SHA256SUMS), tests the baseline counts and recalculates the 5th, 50th and 95th percentiles from the archived metrics for six experiments. Each experiment includes 20,000 weight evaluations and a check of the first 10,000.
 
-## Recompute from the original inventory
+## Reproduce the analysis offline
 
-A full rerun requires the `data` folder from the complete S1 archive. If you have an authorized copy, keep it outside this repository. The commands below assume the two extracted folders are next to each other.
+The archive includes all 14 study inputs and the three source labels for Table 4. Use a Python 3.12 environment. Install the pinned dependencies once, then run either the basic analysis or the full analysis with both weight experiments.
 
 ```bash
 python -m pip install -r requirements.txt
-python run_analysis.py --data-dir ../NEPT_B4468_Supplementary_Material_S1/data --joint
+python run_analysis.py
+python run_analysis.py --joint
 ```
 
-Omit `--joint` for the baseline, geometry checks and local sensitivity analysis. The [runner](run_analysis.py) verifies the 14 archived inputs and the Table 4 label list, calls the [GLVI calculations](glvi_model.py) and compares new results with the archived tables. Keep the generated `reproduced/` folder private because it contains record-level outputs.
+The full command also covers the basic checks. The [runner](run_analysis.py) validates the [input files](docs/input_checksums.json), calls the [GLVI calculations](glvi_model.py) and compares the new output with the archived values. It leaves the reference results untouched. New files go to `reproduced/basic/` or `reproduced/joint/`.
+
+| Detailed evidence | File |
+| --- | --- |
+| Inventory sources and export history | [Asset manifest](data/provenance/Source_Asset_Manifest.json) and [export provenance](data/provenance/Run_Provenance.json) |
+| Table 3 | [Benchmark rankings](results/records/legacy/baseline_rankings.csv) |
+| Table 4 | [Unrounded endpoints and percentage changes](results/records/temporal_example_endpoint_check.csv) |
+| Section 3.1 | [Repeated labels](results/records/repeated_label_geometry_pairs.csv) and [excluded geometries](results/records/excluded_nonpolygon_records.csv) |
+| Section 4.6 | [Area–volume residuals](results/records/area_volume_residuals.csv) |
 
 ## Citation and data access
 

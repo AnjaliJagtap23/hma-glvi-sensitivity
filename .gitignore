@@ -1,0 +1,15 @@
+# Local inventory files and record-level output
+/data/
+/results/records/
+/reproduced/
+*.zip
+*.docx
+*.dat
+# Local environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.ruff_cache/
+.DS_Store
+Thumbs.db
